@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-slate-50 text-slate-800 antialiased; }
+
+table td, table th {
+  /* reduce font-size slightly for dense matrices */
+  font-size: 0.92rem;
+}
